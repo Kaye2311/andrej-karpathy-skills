@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+> **Read this file before any coding task.** These are the andrej-karpathy-skills (the `karpathy-guidelines` skill) — review and apply all four principles below *before* writing, editing, reviewing, or refactoring any code.
+
 Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-specific instructions as needed.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
